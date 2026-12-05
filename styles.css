@@ -332,7 +332,6 @@ html.sc .paso.bloom .node__leaf { transform: scale(1); }
 .xp__pin { position: sticky; top: 0; height: 100svh; overflow: hidden; background: var(--fondo); }
 .xp__media { position: absolute; inset: 0; overflow: hidden; background: linear-gradient(160deg, #04262B, #1F8A3B 60%, #0096B4); clip-path: inset(calc((1 - var(--ex, 1)) * 22%) calc((1 - var(--ex, 1)) * 20%) round calc((1 - var(--ex, 1)) * 36px)); }
 .xp__media > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; scale: calc(1.25 - .25 * var(--ex, 1)); animation: kenburns 20s ease-in-out infinite alternate; }
-.xp__tint { position: absolute; inset: 0; background: linear-gradient(160deg, rgba(4, 38, 43, .62), rgba(31, 138, 59, .35) 60%, rgba(0, 150, 180, .35)); }
 .xp__fallback { position: absolute; inset: 0; }
 .xl { position: absolute; fill: rgba(255, 255, 255, .12); animation: spin 40s linear infinite; }
 .xl1 { width: 40vmax; height: 40vmax; left: -10vmax; top: -8vmax; } .xl2 { width: 28vmax; height: 28vmax; right: -6vmax; top: 10%; animation-direction: reverse; fill: rgba(134, 204, 58, .18); }
@@ -344,7 +343,8 @@ html.sc .paso.bloom .node__leaf { transform: scale(1); }
 .xw1 { background-image: linear-gradient(120deg, #0096B4, #1AA3E0); translate: calc(var(--ex, 1) * -60vw) 0; }
 .xw2 { background-image: linear-gradient(120deg, #1F8A3B, #86CC3A); translate: calc(var(--ex, 1) * 60vw) 0; }
 .xp__text { position: absolute; inset: 0; z-index: 4; display: flex; flex-direction: column; justify-content: center; align-items: flex-start; gap: 22px; padding: 0 20px; max-width: 980px; color: #fff; opacity: clamp(0, calc((var(--ex, 1) - .75) * 4), 1); translate: 0 calc((1 - var(--ex, 1)) * 40px); }
-.xp__text .h2 { text-shadow: 0 2px 30px rgba(0, 0, 0, .25); }
+.xp__text .h2 { text-shadow: 0 1px 2px rgba(0, 0, 0, .6), 0 2px 6px rgba(0, 0, 0, .55), 0 3px 16px rgba(0, 0, 0, .55), 0 6px 40px rgba(0, 0, 0, .6); }
+.xp__text .eyebrow { padding: 9px 16px; border-radius: 999px; color: var(--texto); }
 html.sc .xp:not(.show) .xp__text { pointer-events: none; }
 
 /* ---------- 8 · PRECIOS ---------- */
